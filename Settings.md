@@ -34,10 +34,12 @@ Possible options:
 ```
 
 ## Target path
+*DISCLAIMER: If you use Kometa overlays, make sure that this path is mapped to the asset folder from Kometa!*
+
 The path where to store the finished assets in, by default `/assets`.  
 
 ## Source directories
-Disclaimer: Priority is from TOP to BOTTOM (DESC). 
+*Disclaimer: Priority is from TOP to BOTTOM (DESC).*
 
 Fill in all the paths (See “+ Add source dir” for additional paths), by default `/posters/xyz`.  
 
@@ -52,7 +54,8 @@ Fill in all the instances to use (See “+ Add instance” for additional instan
 Check this if you (want to) use folders for your assets, instead of a flat file structure.
 
 ### Border replacer
-DISCLAIMER: Currently only able to remove the white border.  
+*DISCLAIMER: Currently only able to remove the white border.*
+
 Run border replacerr after matching assets.
 
 ### Unmatched assets
