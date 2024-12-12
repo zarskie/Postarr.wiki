@@ -15,23 +15,21 @@ In case of issues enable `Debug` now we can do troubleshooting.
 ## Schedule
 Configure a schedule for when the unmatched assets should be run.  
 Possible options:  
-```
-  weekly(sunday@12:00)
-  hourly(30)
-  monthly(13@05:00)
-  cron(0 */3 * * *)
-```
+
+*   cron: `30 22,10 * * *`
+*   ~~weekly(sunday@12:00)~~
+*   ~~hourly(30)~~
+*   ~~monthly(13@05:00)~~
 
 # Poster renamerr settings
 ## Schedule
 Configure a schedule for when the unmatched assets should be run.  
 Possible options:  
-```
-  weekly(sunday@12:00)
-  hourly(30)
-  monthly(13@05:00)
-  cron(0 */3 * * *)
-```
+
+*   cron: `30 22,10 * * *`
+*   ~~weekly(sunday@12:00)~~
+*   ~~hourly(30)~~
+*   ~~monthly(13@05:00)~~
 
 ## Target path
 *DISCLAIMER: If you use Kometa overlays, make sure that this path is mapped to the asset folder from Kometa!*
