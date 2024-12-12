@@ -11,7 +11,7 @@ Click this button to add a new instance for uhd/anime/.. instances
 Select the appropriate log level, by default `info`.  
 In case of issues enable `Debug` now we can do troubleshooting.
 
-# Unmatched assets
+# Unmatched assets settings
 ## Schedule
 Configure a schedule for when the unmatched assets should be run.  
 Possible options:  
@@ -22,7 +22,7 @@ Possible options:
   cron(0 */3 * * *)
 ```
 
-# Poster renamerr
+# Poster renamerr settings
 ## Schedule
 Configure a schedule for when the unmatched assets should be run.  
 Possible options:  
