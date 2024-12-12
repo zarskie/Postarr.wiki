@@ -1,0 +1,90 @@
+# Instances
+Fill in your instance information, this can be the designated container name or ip address.  
+
+## Test button
+The `Test` button should become green, if not, the container is unable to connect with that specific instance.
+
+## + Add instance button
+Click this button to add a new instance for uhd/anime/.. instances
+
+## Log levels
+Select the appropriate log level, by default `info`.  
+In case of issues enable `Debug` now we can do troubleshooting.
+
+# Unmatched assets
+## Schedule
+Configure a schedule for when the unmatched assets should be run.  
+Possible options:  
+```
+  weekly(sunday@12:00)
+  hourly(30)
+  monthly(13@05:00)
+  cron(0 */3 * * *)
+```
+
+# Poster renamerr
+## Schedule
+Configure a schedule for when the unmatched assets should be run.  
+Possible options:  
+```
+  weekly(sunday@12:00)
+  hourly(30)
+  monthly(13@05:00)
+  cron(0 */3 * * *)
+```
+
+## Target path
+The path where to store the finished assets in, by default `/assets`.  
+
+## Source directories
+Disclaimer: Priority is from TOP to BOTTOM (DESC). 
+
+Fill in all the paths (See “+ Add source dir” for additional paths), by default `/posters/xyz`.  
+
+## Library names
+Fill in all the libraries from your Plex instance(s) (See “+ Add library” for additional libraries), by default `Movies`, `TV Shows`.  
+
+## Instances
+Fill in all the instances to use (See “+ Add instance” for additional instances), default instance names: `radarr1`, `sonarr1`, `plex`.  
+
+## Options
+### Asset folders
+Check this if you (want to) use folders for your assets, instead of a flat file structure.
+
+### Border replacer
+DISCLAIMER: Currently only able to remove the white border.  
+Run border replacerr after matching assets.
+
+### Unmatched assets
+Run unmatched assets when poster_renamerr has ran.
+
+### Single run on new item
+Run poster_renamerr when a new item is added in one of your arr’s.
+
+#### Webhook configuration in *arr’s
+##### *arr
+1. Open your *arr
+2. Go to `Settings`
+3. Go to `Connect`
+4. Click on `+`
+5. Name: `Daps-UI`
+6. Select the following     
+    6.1 `On Grab`    
+    6.2 `On file Import`    
+    6.3 `On “x” Add`    
+7. Webhook URL: `http://instance or ip:port/arr-webhook`
+8. Method: `POST`
+9. Click on `Test`
+10. Click on `Save`
+
+### Upload to Plex
+Directly upload assets to Plex, without the use of Kometa
+
+## + Add source dir  
+Add an extra source directory for posters.
+
+## + Add library  
+Add an extra Plex library.
+
+## + Add instance  
+Add an extra instance.
