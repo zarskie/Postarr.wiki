@@ -42,7 +42,8 @@ The path where to store the finished assets in, by default `/assets`.
 ## Source directories
 *Disclaimer: Priority is from TOP to BOTTOM (DESC).*
 
-Fill in all the paths (See “+ Add source dir” for additional paths), by default `/posters/xyz`.  
+Fill in all the paths you want to use (See “+ Add source dir” for additional paths), by default `/posters/xyz`.  
+You can change priority by dragging the hamburger icon.
 
 ## Library names
 Fill in all the libraries from your Plex instance(s) (See “+ Add library” for additional libraries), by default `Movies`, `TV Shows`.  
