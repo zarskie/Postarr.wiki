@@ -1,5 +1,12 @@
 # Instances
-Fill in your instance information, this can be the designated container name or ip address.  
+Fill in your instance information.
+
+## URL
+This can be the designated container name or ip address with the port you’ve assigned.
+
+## API
+Get the API key from your *arr.   
+For more information visit [Servarr Wiki](https://wiki.servarr.com).  
 
 ## Test button
 The `Test` button should become green, if not, the container is unable to connect with that specific instance.
@@ -81,6 +88,8 @@ Run poster_renamerr when a new item is added in one of your arr’s.
 8. Method: `POST`
 9. Click on `Test`
 10. Click on `Save`
+
+For more information visit [Servarr Wiki](https://wiki.servarr.com)
 
 ### Upload to Plex
 Directly upload assets to Plex, without the use of Kometa
