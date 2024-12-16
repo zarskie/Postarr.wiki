@@ -80,9 +80,9 @@ Run poster_renamerr when a new item is added in one of your arr’s.
 3. Go to `Connect`
 4. Click on `+`
 5. Name: `Daps-UI`
-6. Select the following     
+6. Select ONLY 1 the following     
     6.1 `On Grab`    
-    6.2 `On file Import`    
+    6.2 `On file Import` (recommended for Sonarr)    
     6.3 `On “x” Add`    
 7. Webhook URL: `http://instance or ip:port/arr-webhook`
 8. Method: `POST`
