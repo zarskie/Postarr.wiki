@@ -81,10 +81,10 @@ Run poster_renamerr when a new item is added in one of your arr’s.
 4. Click on `+`
 5. Name: `Daps-UI`
 6. Select ONLY 1 the following     
-    6.1 `On Grab` (not recommended)     
-    6.2 `On File Import` (recommended for Radarr)     
-    6.3 `On Import Complete` (recommended for Sonarr)     
-    6.4 `On “x” Add` (not recommended, mainly used for testing)     
+    6.1 `On File Import` (recommended for Radarr)     
+    6.2 `On Import Complete` (recommended for Sonarr)     
+    6.3 `On Grab` (not recommended)          
+    6.4 `On “x” Add` (not recommended, mainly used for testing)      
 7. Webhook URL: `http://instance or ip:port/arr-webhook`
 8. Method: `POST`
 9. Click on `Test`
