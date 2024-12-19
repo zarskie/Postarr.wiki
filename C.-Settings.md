@@ -29,6 +29,9 @@ Possible options:
 *   `weekly(sunday@12:00)`
 *   `monthly(13@05:00)`
 
+## Show all unmatched
+When enabled, this will show all assets that are unmatched, including future releases that are not available yet but are existing in your *arr’s.
+When disabled, you will only get unmatched assets that are existing, available and released.
 
 # Poster renamerr settings
 ## Schedule
@@ -94,6 +97,9 @@ For more information visit [Servarr Wiki](https://wiki.servarr.com)
 
 ### Upload to Plex
 Directly upload assets to Plex, without the use of Kometa
+
+### Reapply posters
+Force upload of all posters to Plex for that specific run (webhook items will only force upload the items available in the webhook), this will remove Kometa overlays when applicable!
 
 ## + Add source dir  
 Add an extra source directory for posters.
