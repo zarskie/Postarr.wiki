@@ -33,6 +33,10 @@ Possible options:
 When enabled, this will show all assets that are unmatched, including future releases that are not available yet but are existing in your *arr’s.
 When disabled, you will only get unmatched assets that are existing, available and released.
 
+## Hide collections
+When enabled, this will hide the collections from unmatched assets.   
+When disabled, you will get to see the collection in unmatched assets.
+
 # Poster renamerr settings
 ## Schedule
 Configure a schedule for when the unmatched assets should be run.  
