@@ -2,7 +2,7 @@
 
 Settings -> Connect -> Webhook
 
-Webhook URL: http://postarr:8000/api/poster-renamer/arr-webhook
+Webhook URL: http://postarr:8000/api/poster-renamer/arr-webhook\n
 Method: POST
 
 ## Radarr
